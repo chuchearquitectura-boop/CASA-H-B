@@ -10,3 +10,11 @@ Patrón maestro actualizado con el PNG exacto aportado por el arquitecto. Solo s
 R05 Conceptos: cinco láminas aportadas por el cliente, integradas completas en el capítulo conceptual. Navegación y ampliación. Se conservan las plantas originales como referencia técnica.
 
 R05 móvil: marca tipográfica sin símbolo, franja del patrón alineada, controles táctiles y ampliación de láminas.
+
+## R06 · Visita arquitectónica móvil
+- Navegación inferior: Inicio, Recorrer, Conceptos y Planos.
+- Tres recorridos guiados con 13 escenas originales; deslizamiento lateral y flechas, sin reproducción automática. Cada escena incluye ubicación referencial en la planta, no posición de cámara.
+- Planos completos ajustados al ancho, selector de espacios, zoom y PDF original. Se conservan las cinco láminas del atlas, la marca tipográfica y el patrón maestro.
+- Escritorio conserva la estructura editorial R05.
+- Verificación estática: sintaxis JS, identificadores y rutas de archivos. La política del navegador del entorno impidió las pruebas visuales y táctiles; revisar en Android y iPhone antes de enviar al cliente.
+- Sustituir los archivos de la raíz del repositorio CASA-H-B por el contenido del ZIP; mantener assets en su ubicación.
